@@ -434,4 +434,5 @@ For issues and questions:
 
 **Built with ❤️ by the Chill Panda Team**
 
-🐼 *Making gaming fair, fun, and financially rewarding!*
+🐼 *Making gaming fair, fun, and financially rewarding!*#   c h i l l _ p a n d a  
+ 
